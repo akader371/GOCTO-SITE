@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GOCTO — Token on Pharos Network</title>
+  <meta name="description" content="GOCTO — the fuel of visionaries on Pharos Network. More than a token, a movement." />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="GOCTO — Token on Pharos Network" />
+  <meta property="og:description" content="GOCTO — the fuel of visionaries on Pharos Network. More than a token, a movement." />
+  <meta property="og:image" content="YOUR_BANNER_URL" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#0f1724;
+      --muted:#9aa4bf;
+      --accent:#6ef0ff;
+      --accent-2:#7c4dff;
+      --glass: rgba(255,255,255,0.04);
+      --glass-2: rgba(255,255,255,0.02);
+      --radius:14px;
+      --maxw:1100px;
+      font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#071021 0%, #07162b 60%);
+      color: #e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .container{
+      max-width:var(--maxw);
+      margin:0 auto;
+      padding:28px;
+    }
+
+    /* Header */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:28px;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo-wrap{
+      width:56px;height:56px;
+      display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(124,77,255,0.12), inset 0 -6px 14px rgba(0,0,0,0.2);
+    }
+    .brand h1{font-size:18px;margin:0;font-weight:700;letter-spacing:0.6px;}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px}
+    .btn{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:#061025;
+      border:none;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;
+      box-shadow:0 6px 20px rgba(110,240,255,0.08);
+    }
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 420px;
+      gap:22px;
+      align-items:center;
+      margin-bottom:28px;
+    }
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      border-radius: var(--radius);
+      padding:28px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      border:1px solid var(--glass);
+      min-height:220px;
+    }
+    .tagline{font-size:20px;font-weight:700;margin:6px 0 12px}
+    .desc{color:var(--muted);margin-bottom:16px}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .muted{color:var(--muted);font-size:13px}
+
+    /* Right card */
+    .card-right{
+      background: linear-gradient(180deg, rgba(124,77,255,0.06), rgba(110,240,255,0.03));
+      border-radius:12px;padding:16px;border:1px solid var(--glass-2);
+    }
+    .banner{
+      height:120px;border-radius:10px;background-size:cover;background-position:center;margin-bottom:12px;
+      display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:700;
+      text-shadow:0 4px 18px rgba(7,10,20,0.6);
+    }
+
+    .info-list{display:grid;gap:8px}
+    .info-row{display:flex;justify-content:space-between;align-items:center;padding:8px 6px;border-radius:8px;background:rgba(255,255,255,0.01)}
+    .copy-btn{padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--accent);cursor:pointer;font-weight:700}
+
+    /* Sections */
+    section{margin:28px 0}
+    .card{background:linear-gradient(180deg,#071224 0%, #071428 100%);border-radius:12px;padding:18px;border:1px solid var(--glass)}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:10px;border-bottom:1px dashed rgba(255,255,255,0.03);text-align:left;font-size:14px}
+    th{color:var(--muted);font-weight:700;font-size:13px}
+
+    /* Footer */
+    footer{margin-top:36px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      nav{display:none}
+    }
+    @media (max-width:520px){
+      .logo-wrap{width:46px;height:46px}
+      .banner{height:100px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="#" class="brand" aria-label="GOCTO home">
+        <div class="logo-wrap" aria-hidden="true">
+          <!-- SVG logo: stylized bolt + GO -->
+          <svg width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#6ef0ff"/>
+                <stop offset="1" stop-color="#7c4dff"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="64" height="64" rx="12" fill="url(#g1)"/>
+            <path d="M26 14 L38 14 L30 34 L42 34 L22 50 L32 30 L22 30 Z" fill="#061025"/>
+          </svg>
+        </div>
+        <div>
+          <h1>GOCTO <span style="font-weight:600;color:var(--accent);font-size:12px;margin-left:6px">GOCTO</span></h1>
+          <p>Fueling visionaries on Pharos Network</p>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div style="display:flex;gap:8px;align-items:center">
+        <button class="btn" onclick="scrollToSection('contact')">Get Involved</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="hero-card card">
+          <div style="display:flex;align-items:flex-start;gap:12px">
+            <!-- Inline logo small -->
+            <div style="width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;box-shadow:0 10px 30px rgba(7,10,30,0.5)">
+              <strong style="color:#061025;font-size:18px">G</strong>
+            </div>
+            <div style="flex:1">
+              <div class="tagline">GOCTO ⚡ — the fuel of visionaries on Pharos Network.</div>
+              <div class="desc">More than a token, a movement. GOCTO aims to power community-driven initiatives, fast micro-payments, and experimentations across Pharos Network.</div>
+              <div class="cta-row">
+                <button class="btn" onclick="openLink('#')">View on Zentra</button>
+                <button class="copy-btn" onclick="copyText('0x955f5edf4b8ea426ee660d8d331ee9ecbe4f83ae')">Copy Contract</button>
+                <a class="muted" href="#tokenomics" style="align-self:center;text-decoration:none">Tokenomics →</a>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+            <div style="background:rgba(255,255,255,0.01);padding:12px;border-radius:10px;min-width:140px">
+              <div class="muted">Symbol</div>
+              <div style="font-weight:800;font-size:18px;margin-top:6px">GOCTO</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.01);padding:12px;border-radius:10px;min-width:140px">
+              <div class="muted">Network</div>
+              <div style="font-weight:800;font-size:18px;margin-top:6px">Pharos</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.01);padding:12px;border-radius:10px;min-width:160px">
+              <div class="muted">Total Supply</div>
+              <div style="font-weight:800;font-size:18px;margin-top:6px">1,000,000,000 GOCTO</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card-right">
+          <div class="banner" id="banner" style="background-image:url('YOUR_BANNER_URL');">
+            <!-- If no banner provided, fallback gradient -->
+            <div style="background:linear-gradient(180deg, rgba(0,0,0,0.0), rgba(0,0,0,0.35)); padding:8px;border-radius:8px">
+              <div style="font-size:15px">GOCTO</div>
+              <div style="font-size:12px;color:rgba(255,255,255,0.9)">GOCTO ⚡ — Fueling visionaries</div>
+            </div>
+          </div>
+
+          <div class="info-list">
+            <div class="info-row"><div class="muted">Contract</div><div style="font-family:monospace;font-size:13px">0x955f5edf4b8ea426ee660d8d331ee9ecbe4f83ae</div></div>
+            <div class="info-row"><div class="muted">Explorer</div><a class="muted" href="#" onclick="openLink('#')">Pharos Explorer</a></div>
+            <div class="info-row"><div class="muted">Social</div>
+              <div style="display:flex;gap:8px">
+                <a class="muted" href="https://x.com/@Gocto_on_pharos" target="_blank">@Gocto_on_pharos</a>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="copy-btn" onclick="copyText('0x955f5edf4b8ea426ee660d8d331ee9ecbe4f83ae')">Copy Address</button>
+              <button class="copy-btn" onclick="copyText('https://zentra.example/buy/YOUR_CONTRACT_ADDRESS')">Copy Buy Link</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <section id="about">
+        <div class="card">
+          <h2 style="margin-top:0">About GOCTO</h2>
+          <p class="muted">GOCTO is a community-first token on Pharos Network designed for quick micro-transactions, DAO experiments and rewarding contributors. Built to be lightweight, with clear tokenomics and a focus on community governance.</p>
+          <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+            <div style="background:var(--glass);padding:12px;border-radius:10px">
+              <div class="muted">Use cases</div>
+              <div style="font-weight:700">Community rewards · Micro-payments · Governance</div>
+            </div>
+            <div style="background:var(--glass);padding:12px;border-radius:10px">
+              <div class="muted">Launch</div>
+              <div style="font-weight:700">Zentra on Pharos Network</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tokenomics">
+        <div class="card">
+          <h2 style="margin-top:0">Tokenomics (example)</h2>
+          <div class="grid-2" style="margin-top:12px">
+            <div>
+              <table>
+                <thead><tr><th>Allocation</th><th>Amount</th></tr></thead>
+                <tbody>
+                  <tr><td>Community & Airdrops</td><td>30% (300,000,000)</td></tr>
+                  <tr><td>Team (vesting)</td><td>15% (150,000,000)</td></tr>
+                  <tr><td>Ecosystem & Grants</td><td>25% (250,000,000)</td></tr>
+                  <tr><td>Liquidity</td><td>20% (200,000,000)</td></tr>
+                  <tr><td>Reserve</td><td>10% (100,000,000)</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div>
+              <p class="muted">Notes:</p>
+              <ul style="margin-top:6px;color:var(--muted);padding-left:18px">
+                <li>Team tokens vested over 12–24 months</li>
+                <li>Community allocations distributed via fair airdrop & tasks</li>
+                <li>Liquidity seeded on launch on Zentra / Pharos DEX</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="roadmap">
+        <div class="card">
+          <h2 style="margin-top:0">Roadmap (short)</h2>
+          <ol style="color:var(--muted)">
+            <li>Launch on Zentra — mint & provide initial liquidity</li>
+            <li>Community airdrop & governance setup</li>
+            <li>Partnerships & ecosystem grants</li>
+            <li>DAO treasury & voting modules</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="card">
+          <h2 style="margin-top:0">Contact & Join</h2>
+          <p class="muted">Want to help build? Join the GOCTO community:</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+            <a class="btn" href="#" onclick="openLink('https://x.com/Gocto_on_pharos')">Follow on X</a>
+            <a class="btn" href="#" onclick="openLink('#')">Community Chat</a>
+            <button class="btn" onclick="copyText('0x955f5edf4b8ea426ee660d8d331ee9ecbe4f83ae')">Copy contract</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <strong>GOCTO</strong> — Built for the Pharos community.</div>
+      <div>Made with ⚡ • <span class="muted">Replace placeholders before launch</span></div>
+    </footer>
+  </div>
+
+  <script>
+    function copyText(text){
+      if (!text || text === 'YOUR_CONTRACT_ADDRESS') {
+        // If user didn't replace, copy placeholder explanation
+        navigator.clipboard.writeText(text === 'YOUR_CONTRACT_ADDRESS' ? 'Replace_THIS_WITH_YOUR_CONTRACT_ADDRESS' : text).then(()=> {
+          alert('Copied to clipboard.');
+        }, ()=> alert('Failed to copy.'));
+        return;
+      }
+      navigator.clipboard.writeText(text).then(()=> {
+        alert('Copied to clipboard.');
+      }, ()=> alert('Failed to copy.'));
+    }
+
+    function openLink(url){
+      try{
+        if(url === '#') window.scrollTo({top:0,behavior:'smooth'});
+        else window.open(url, '_blank');
+      }catch(e){
+        console.error(e);
+      }
+    }
+
+    function scrollToSection(id){
+      const el = document.getElementById(id);
+      if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+
+    // Small fallback for banner: if user didn't set image, use gradient
+    (function(){
+      const b = document.getElementById('banner');
+      const url = b.style.backgroundImage;
+      if(!url || url.includes('YOUR_BANNER_URL')){
+        b.style.backgroundImage = 'linear-gradient(135deg, rgba(110,240,255,0.08), rgba(124,77,255,0.08))';
+      }
+    })();
+  </script>
+</body>
+</html>
